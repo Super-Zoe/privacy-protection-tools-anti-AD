@@ -1,7 +1,7 @@
 !Title: anti-AD for AdGuard
-!Version: 20261225230556649568956
-!Last modified: Fri Dec 25 23:05:56 UTC 2026
-!Updated: 2026-12-25T23:05:56+00:00
+!Version: 20261228125429020768965
+!Last modified: Mon Dec 28 12:54:29 UTC 2026
+!Updated: 2026-12-28T12:54:29+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
